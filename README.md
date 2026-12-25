@@ -1,6 +1,6 @@
 # Sudden Strike Remastered
 
-Fan-made co-op mod for Sudden Strike Gold: two to four players, one army, against the computer.
+Coop/Hardcore mod for sudden strike gold
 
 **[Download version 2.0](https://github.com/Qpine1784/sudden-strike-remastered/raw/main/Sudden.Strike.Remastered.2.0.zip)**
 
