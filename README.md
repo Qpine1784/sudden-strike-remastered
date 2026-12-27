@@ -2,7 +2,7 @@
 
 Co-op/Hardcore mod for Sudden Strike Gold
 
-**[Download version 2.4](https://github.com/Qpine1784/sudden-strike-remastered/raw/main/Sudden.Strike.Remastered.2.4.zip)**
+**[Download version 2.5](https://github.com/Qpine1784/sudden-strike-remastered/raw/main/Sudden.Strike.Remastered.2.5.zip)**
 
 1. Close the game and unzip the whole file.
 2. Double-click `INSTALL CO-OP.bat`. `READ ME.txt` explains the rest.
