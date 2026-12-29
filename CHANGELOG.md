@@ -4,6 +4,9 @@ Newest version first. The numbers started again at 1.0.0 after 3.1, so 1.0.0 and
 
 Everybody you play co-op with should have the same version.
 
+## 1.0.3 (December 29, 2026)
+- You can ping in co-op and hardcore now, just like in multiplayer: hold Ctrl and left-click a place on the small map. It flashes on everybody's small map, and Space takes you there.
+
 ## 1.0.2 (December 29, 2026)
 - The lobby has snow on its buttons at Christmas too.
 - On holidays the buttons change color in every menu and in the lobby. CREATE HARDCORE always stays red.
