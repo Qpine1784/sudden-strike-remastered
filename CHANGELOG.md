@@ -4,23 +4,6 @@ Newest version first. The numbers started again at 1.0.0 after 3.1, so 1.0.0 and
 
 Everybody you play co-op with should have the same version.
 
-## 1.0.5 (January 2, 2027)
-- The AI players are a lot smarter. They meet before an attack, go together, share the map with their allies, keep guards at their zeppelins and go back when they are too weak.
-- AIs use every kind of unit now: trucks and scout cars drive soldiers to the front, bazooka men ride in jeeps to attack a lone tank, tank destroyers, motorcycles and medics do their part, supply trucks repair broken-down vehicles, and trucks bring ammo crates to guns that run low.
-- AIs don't sit in a big group at a cliff any more.
-- AIs don't send spy planes to the same place again and again.
-- Less delay in MULTIPLAYER: your units react to your orders much sooner.
-- AIs get their points at the end of a match, so their scores aren't too low any more.
-- Lobby: "+ add AI" is only on open lines, the map's text doesn't cover the AI's page any more, and you hear only one voice when you change an AI's nation.
-- 1.0.5 and 1.0.4 can play together. Everybody should update for the new AIs and the faster orders, above all the host.
-
-## 1.0.4 (January 2, 2027)
-- AI players in MULTIPLAYER. Play 1v1 against an AI, or mix AIs and friends. The host clicks "+ add AI" on an open line in the lobby.
-- Six types: Standard, Defensive, Offensive, Balanced, Opportunist and Random. Click an AI in the lobby to change its type, nation, color or team.
-- AIs follow the same rules as you: they only see what their troops see, and they can only give so many orders per minute. They lay mines, too, so watch your step.
-- You can save a match with AIs and go on later.
-- Everybody needs 1.0.4 for a match with AIs, and for co-op with somebody who has 1.0.4. Without AIs you can still play MULTIPLAYER with people who have an older version or no mod.
-
 ## 1.0.3 (December 29, 2026)
 - You can ping in co-op and hardcore now, just like in multiplayer: hold Ctrl and left-click a place on the small map. It flashes on everybody's small map, and Space takes you there.
 

@@ -2,7 +2,7 @@
 
 Co-op/Hardcore mod for Sudden Strike Gold
 
-**[Download version 1.0.5](https://github.com/Qpine1784/sudden-strike-remastered/raw/main/Sudden.Strike.Remastered.1.0.5.zip)**
+**[Download version 1.0.3](https://github.com/Qpine1784/sudden-strike-remastered/raw/main/Sudden.Strike.Remastered.1.0.3.zip)**
 
 [What changed in each version](CHANGELOG.md)
 
