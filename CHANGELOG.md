@@ -4,6 +4,13 @@ Newest version first. The numbers started again at 1.0.0 after 3.1, so 1.0.0 and
 
 Everybody you play co-op with should have the same version.
 
+## 1.0.4 (January 2, 2027)
+- AI players in MULTIPLAYER. Play 1v1 against an AI, or mix AIs and friends. The host clicks "+ add AI" on an open line in the lobby.
+- Six types: Standard, Defensive, Offensive, Balanced, Opportunist and Random. Click an AI in the lobby to change its type, nation, color or team.
+- AIs follow the same rules as you: they only see what their troops see, and they can only give so many orders per minute. They lay mines, too, so watch your step.
+- You can save a match with AIs and go on later.
+- Everybody needs 1.0.4 for a match with AIs, and for co-op with somebody who has 1.0.4. Without AIs you can still play MULTIPLAYER with people who have an older version or no mod.
+
 ## 1.0.3 (December 29, 2026)
 - You can ping in co-op and hardcore now, just like in multiplayer: hold Ctrl and left-click a place on the small map. It flashes on everybody's small map, and Space takes you there.
 
