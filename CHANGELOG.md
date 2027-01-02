@@ -4,6 +4,10 @@ Newest version first. The numbers started again at 1.0.0 after 3.1, so 1.0.0 and
 
 Everybody you play co-op with should have the same version.
 
+## 1.0.6 (January 2, 2027)
+- The same as 1.0.3. If you have 1.0.4 or 1.0.5, click UPDATE to go back.
+- You can play co-op with people who have 1.0.0 to 1.0.3, but not with 1.0.4 or 1.0.5.
+
 ## 1.0.3 (December 29, 2026)
 - You can ping in co-op and hardcore now, just like in multiplayer: hold Ctrl and left-click a place on the small map. It flashes on everybody's small map, and Space takes you there.
 
